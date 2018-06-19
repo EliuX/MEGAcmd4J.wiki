@@ -1,5 +1,3 @@
-# Quick Start
-
 In this short steps you will be able to start using the library in your Java project using Maven or Gradle.
 
 ## First of all Install MEGAcmd
