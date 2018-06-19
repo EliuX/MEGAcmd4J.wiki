@@ -1,0 +1,1 @@
+Mega is an Open Source Library under the [MIT](https://opensource.org/licenses/MIT) License created by [Eliecer Hernández Garbey](https://eliux.github.io/).
