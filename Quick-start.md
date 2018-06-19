@@ -1,6 +1,6 @@
 In this short steps you will be able to start using the library in your Java project using Maven or Gradle.
 
-## First of all Install MEGAcmd
+## First of all install MEGAcmd
 Install [MEGAcmd](https://github.com/meganz/MEGAcmd). Available packages for MEGAcmd in all supported 
 platforms should be found [here](https://mega.nz/cmd). You will know you have it installed when you get an answer from
 
@@ -21,7 +21,7 @@ The most common ways to setup you credentials are:
   * `MEGA_PWD`: Corresponding password
 * Using an existing session, which can be rehused as long as it don't be closed.
 
-## Add the dependency
+## Add the dependency of the library to your project
 Using maven you just need to add the dependency
 
 ```xml
@@ -41,7 +41,7 @@ You can check the `version` in the [Maven Central Repository](https://mvnreposit
 
 ## Start writing code 
 
-### First of all you have to initiate a session
+### Initiate a session
 The entry point (facade class) of the library is `com.github.eliux.mega.Mega`. 
 
 If you want to start the session from scratch then use `com.github.eliux.mega.Mega#login` it will authenticate using multiple ways of credentials which derivates from the `com.github.eliux.mega.auth.MegaAuth` class which creates a `com.github.eliux.mega.MegaSession` which the `login` function, which refers to the MEGAcmd command with the same name. If you execute `MegaClient login --help` you will get as response:
