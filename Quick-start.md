@@ -69,7 +69,7 @@ But the most of the cases the developer wants to use an existing session if exis
  MegaSession sessionMega = Mega.init();
 ```
 
-## Execute commands with the created MegaSession
+## Execute commands with the initiated MegaSession
 When you start a session with any of the options `com.github.eliux.mega.Mega` provides you will get always a `com.github.eliux.mega.MegaSession` instance. Use it to execute the same commands you find in **MEGAcmd**. Of course, not all will be available, but thanks to an IDE you will get it easy because the class inself contains all what you need to do, e.g.:
 
 ```java
