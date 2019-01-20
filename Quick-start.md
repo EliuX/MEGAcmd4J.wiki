@@ -85,8 +85,10 @@ When you start a session with any of the options `com.github.eliux.mega.Mega` pr
  final List<FileInfo> currentFiles = sessionMega.ls("megacmd4j/").call();
 
  //Prints the name of any file it founds: there should only one
- files.stream().filter(FileInfo::isFile).map(FileInfo::getName).findAny()
-         .ifPresent(System.out::println);
+ files.stream().filter(FileInfo::isFile)
+               .map(FileInfo::getName)
+               .findAny()
+               .ifPresent(System.out::println);
 ```
 
 It should output the name of the file:
@@ -95,7 +97,7 @@ It should output the name of the file:
  yolo-infinite.txt
 ```
 
-You will find more code like this in the tests of the application. E.g. [BasicActionsTest](https://github.com/EliuX/MEGAcmd4J/blob/master/src/test/java/com/github/eliux/mega/cmd/BasicActionsTest.java).
+You will find more code like this in the tests of the application. E.g. [BasicActionsTest](https://github.com/EliuX/MEGAcmd4J/blob/master/src/test/java/io/github/eliux/mega/cmd/BasicActionsTest.java).
 
 You might have noticed all commands are not executed until you call a `run` or a `call` function at the end. This is because some of then can be configured with options or additional parameters as their MEGAcmd equivalent commands. They were designed to be flexible with threads, by implementing `java.util.concurrent.Callable` if the command returns something or `java.lang.Runnable` if it doesnt.
 
