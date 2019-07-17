@@ -82,7 +82,7 @@ When you start a session with any of the options `com.github.eliux.mega.Mega` pr
                 .run();
 
  //List all files in the remote folder
- final List<FileInfo> currentFiles = sessionMega.ls("megacmd4j/").call();
+ final List<FileInfo> files = sessionMega.ls("megacmd4j/").call();
 
  //Prints the name of any file it founds: there should only one
  files.stream().filter(FileInfo::isFile)
